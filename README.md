@@ -1,6 +1,6 @@
-# Hi, I'm Prangon Sarwar
+# Hi, I'm Prangon
 
-BBA (2026), Institute of Business Administration (IBA), University of Dhaka.
+Marketing and Data graduate from Institute of Business Administration (IBA), University of Dhaka.
 
 I like to build interesting stuff. Most of it starts with a question, uses public data, and keeps
 itself up to date: every dashboard below refreshes on its own through GitHub Actions.
@@ -19,11 +19,6 @@ itself up to date: every dashboard below refreshes on its own through GitHub Act
 | **[Glance](https://github.com/prans-code/glance)** | My own add-on for Claude Code: usage in plain words and an automatic model router above the message box | [Repo](https://github.com/prans-code/glance) |
 | **[GRE Practice Centre](https://github.com/prans-code/gre-practice-centre)** | Free, timed GRE practice in the current shorter format | [Site](https://prans-code.github.io/gre-practice-centre/) |
 
-## How I work
-
-- Question first, then data; every number links to its source.
-- Forecasts are written down **before** the result, then checked.
-- Where AI helped write or label something, the project says so.
 
 ## Contact
 
