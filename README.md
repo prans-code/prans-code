@@ -16,6 +16,7 @@ itself up to date: every dashboard below refreshes on its own through GitHub Act
 | **[LA crime records](https://github.com/prans-code/la-crime-prediction-perceptron-machine)** | How well do a calibrated Perceptron and a small neural network classify 1M LAPD records, and do they hold up on new data? | [Dashboard](https://la-crime-prediction-perceptron-mach.vercel.app/) · updates weekly, live records |
 | **[Avatar 3 opening-weekend forecast](https://github.com/prans-code/avatar3-boxoffice)** | A dated forecast checked against the real result, then a post-mortem of why it missed | [Dashboard](https://avatar3-boxoffice.vercel.app/) · updates weekly, forecast any upcoming film |
 | **[TripMate](https://github.com/rrraiyan/tripmate-agent)** (team project) | An AI travel-planning agent, built with Raiyan Razi Rahman and Shahad Islam Mugdho | [App](https://tripmate-agent.onrender.com) |
+| **[YouTube Autopilot](https://github.com/rrraiyan/youtube-autopilot)** (team project) | Give it a topic and it researches, writes, voices and edits a YouTube video with Shorts, ready to upload; built with Raiyan Razi Rahman | [Repo](https://github.com/rrraiyan/youtube-autopilot) |
 | **[Glance](https://github.com/prans-code/glance)** | My own add-on for Claude Code: usage in plain words and an automatic model router above the message box | [Repo](https://github.com/prans-code/glance) |
 | **[GRE Practice Centre](https://github.com/prans-code/gre-practice-centre)** | Free, timed GRE practice in the current shorter format | [Site](https://gre-practice-centre.vercel.app/) |
 
