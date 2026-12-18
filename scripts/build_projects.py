@@ -59,7 +59,12 @@ def name_of(repo: str, fallback: str) -> str:
 
 def row(p: dict) -> str:
     repo = p["repo"]
-    info = api(f"repos/{repo}")
+    try:
+        info = api(f"repos/{repo}")
+    except Exception:
+        # Private repo (or unreachable): show it without links until it is public.
+        team = " (team project)" if p.get("team") else ""
+        return f"| **{p.get('name', repo.split('/')[1])}**{team} | {plain(p.get('description', ''))} | {p.get('private_note', 'Private for now')} |"
     url = info["html_url"]
     name = name_of(repo, info["name"])
     question = plain(p.get("description") or info.get("description") or "")

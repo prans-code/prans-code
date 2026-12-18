@@ -22,6 +22,12 @@
       "note": "updates weekly, forecast any upcoming film"
     },
     {
+      "repo": "prans-code/send",
+      "name": "Send",
+      "description": "A phone-first bouldering training app: climbing log, hangboard timer, finger-strength tests, Bangladeshi food macros and joint-angle tracking",
+      "private_note": "Coming soon"
+    },
+    {
       "repo": "rrraiyan/tripmate-agent",
       "link_label": "App"
     },
