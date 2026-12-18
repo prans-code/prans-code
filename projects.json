@@ -1,0 +1,41 @@
+{
+  "_note": "Order and extras for the Projects table. Name, question and live link come from each repo itself: the README's first heading, the About description and the About website. Change those in the repo and the table follows on the next daily run. A \"description\" here overrides the repo's About text (used for repos you cannot edit).",
+  "projects": [
+    {
+      "repo": "prans-code/spotify-social-listening-demo",
+      "link_label": "Dashboard",
+      "note": "updates daily, live posts"
+    },
+    {
+      "repo": "prans-code/bangladesh-lng-dependence",
+      "link_label": "Site",
+      "note": "updates monthly, daily oil price"
+    },
+    {
+      "repo": "prans-code/la-crime-prediction-perceptron-machine",
+      "link_label": "Dashboard",
+      "note": "updates weekly, live records"
+    },
+    {
+      "repo": "prans-code/avatar3-boxoffice",
+      "link_label": "Dashboard",
+      "note": "updates weekly, forecast any upcoming film"
+    },
+    {
+      "repo": "rrraiyan/tripmate-agent",
+      "link_label": "App"
+    },
+    {
+      "repo": "rrraiyan/youtube-autopilot",
+      "team": true,
+      "description": "Give it a topic and it researches, writes, voices and edits a YouTube video with Shorts, ready to upload; built with Raiyan Razi Rahman"
+    },
+    {
+      "repo": "prans-code/glance"
+    },
+    {
+      "repo": "prans-code/gre-practice-centre",
+      "link_label": "Site"
+    }
+  ]
+}
