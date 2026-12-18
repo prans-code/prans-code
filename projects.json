@@ -24,7 +24,9 @@
     {
       "repo": "prans-code/send",
       "name": "Send",
-      "description": "A phone-first bouldering training app: climbing log, hangboard timer, finger-strength tests, Bangladeshi food macros and joint-angle tracking",
+      "description": "A free bouldering training app for the phone: daily Climb and Finger readiness scores, climbing and hangboard log, Apple Health import, meal-photo macros from Bangladesh's food table and video movement coaching",
+      "link_label": "App",
+      "note": "works offline",
       "private_note": "Coming soon"
     },
     {
