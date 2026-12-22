@@ -72,6 +72,8 @@ def row(p: dict) -> str:
     live = f"[{p.get('link_label', 'Site')}]({home})" if home else f"[Repo]({url})"
     if p.get("note"):
         live += " · " + p["note"]
+    # Small badge showing how long ago the repo last changed (the daily jobs keep it fresh).
+    live += f" <br>![updated](https://img.shields.io/github/last-commit/{repo}?label=updated&style=flat-square&labelColor=1a1a1a&color=2ea043)"
     team = " (team project)" if p.get("team") else ""
     return f"| **[{name}]({url})**{team} | {question} | {live} |"
 
