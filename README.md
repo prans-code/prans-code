@@ -28,5 +28,4 @@ itself up to date: every dashboard below refreshes on its own through GitHub Act
 
 [LinkedIn](https://www.linkedin.com/in/prangon-sarwar/) · prangonsarwar@gmail.com
 
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=prans-code&show_icons=true&hide_border=true&theme=transparent)
 ![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=prans-code&layout=compact&hide_border=true&theme=transparent)
