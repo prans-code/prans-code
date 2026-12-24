@@ -45,6 +45,8 @@ itself up to date: every dashboard below refreshes on its own through GitHub Act
 | **[GRE Practice Centre](https://github.com/prans-code/gre-practice-centre)** | Free, timed GRE practice in the current shorter format | [Site](https://gre-practice-centre.vercel.app/) <br>![updated](https://img.shields.io/github/last-commit/prans-code/gre-practice-centre?label=updated&style=flat-square&labelColor=1a1a1a&color=2ea043) |
 <!-- PROJECTS:END -->
 
+<sub>This table rebuilds itself every day: [`scripts/build_projects.py`](scripts/build_projects.py) reads each repository's own title, description and website.</sub>
+
 
 ## Contact
 
