@@ -1,49 +1,124 @@
 {
-  "_note": "Order and extras for the Projects table. Name, question and live link come from each repo itself: the README's first heading, the About description and the About website. Change those in the repo and the table follows on the next daily run. A \"description\" here overrides the repo's About text (used for repos you cannot edit).",
-  "projects": [
+  "_note": "The cards on the profile page, in order. scripts/build_projects.py turns this file into the part of README.md between the PROJECTS markers. 'app' is the button text; its link is the repo's own About website, or 'site' here when the repo is private. Set code to false to leave out the link to the code. 'badge' adds the 'updated' badge. 'wide' makes a card fill the row.",
+  "groups": [
     {
-      "repo": "prans-code/spotify-social-listening-demo",
-      "link_label": "Dashboard",
-      "note": "updates daily, live posts"
+      "title": "Dashboards that keep themselves up to date",
+      "projects": [
+        {
+          "repo": "prans-code/bangladesh-lng-dependence",
+          "name": "Bangladesh LNG Ledger",
+          "image": "lng.png",
+          "alt": "Bangladesh LNG Ledger: in 2026, emergency gas cost Bangladesh Tk 670 extra for every person in the country, beside a map of the shipping routes",
+          "question": "What did the 2026 gas crisis cost each of us?",
+          "text": "About Tk 670 a person. Six models on public data follow Bangladesh's gas imports, from the price of each cargo to the subsidy and the trade link with the US. It began as my BBA internship report.",
+          "app": "Open the dashboard",
+          "site": "https://bangladesh-lng-dependence.vercel.app/",
+          "tools": "Python · Jupyter · new prices monthly",
+          "badge": true
+        },
+        {
+          "repo": "prans-code/spotify-social-listening-demo",
+          "name": "Public Sentiment Monitor",
+          "image": "sentiment.png",
+          "alt": "Public Sentiment Monitor: people are split about Spotify, 34% positive, 31% neutral and 35% negative",
+          "question": "Does the mood online follow real events?",
+          "text": "Collects public posts from Bluesky and YouTube about Spotify, Netflix and Apple Music, has an AI label how people feel, then flags the days when the talk jumps and the likely cause.",
+          "app": "Open the dashboard",
+          "site": "https://spotify-social-listening-demo.vercel.app/",
+          "tools": "Python · Gemini · new posts daily",
+          "badge": true
+        },
+        {
+          "repo": "prans-code/avatar3-boxoffice",
+          "name": "Film opening forecast",
+          "image": "film.png",
+          "alt": "Dashboard headline: I forecast Avatar 3's opening before release. Then it opened.",
+          "question": "Can you call a film's opening before release?",
+          "text": "I tried with Avatar: Fire and Ash. My main figures ran from $139M to $269M, and it opened at $89M. The page shows why I missed, and now forecasts upcoming films every Monday.",
+          "app": "Open the dashboard",
+          "site": "https://avatar3-boxoffice.vercel.app/",
+          "tools": "Python · LightGBM · new forecasts weekly",
+          "badge": true
+        },
+        {
+          "repo": "prans-code/la-crime-prediction-perceptron-machine",
+          "name": "LA crime records",
+          "image": "la-crime.png",
+          "alt": "Dashboard headline: can a simple model tell serious crime records from the rest?",
+          "question": "Can a simple model spot a serious crime record?",
+          "text": "Partly. On a million police records the simplest model scores 0.82 and the best 0.91, where 0.5 is a coin toss. The page also shows who the mistakes fall on, and what this data can't tell you.",
+          "app": "Open the dashboard",
+          "site": "https://la-crime-prediction-perceptron-mach.vercel.app/",
+          "tools": "Python · scikit-learn · TensorFlow · retrained weekly",
+          "badge": true
+        }
+      ]
     },
     {
-      "repo": "prans-code/bangladesh-lng-dependence",
-      "link_label": "Site",
-      "note": "updates monthly, daily oil price"
+      "title": "Apps and tools",
+      "projects": [
+        {
+          "repo": "prans-code/send",
+          "name": "Send",
+          "image": "send.png",
+          "alt": "Three screens of the Send app: the home screen, a week's training plan and the hang timer",
+          "question": "Should I climb hard today?",
+          "text": "A bouldering training app for the phone. A quick check-in scores how ready your body and fingers are, then plans your week. It also logs climbs and estimates a meal's macros from a photo. Works offline.",
+          "app": "Open the app",
+          "site": "https://send-iota-six.vercel.app",
+          "code": false,
+          "tools": "JavaScript · Supabase · Gemini"
+        },
+        {
+          "repo": "prans-code/glance",
+          "name": "Glance",
+          "image": "glance.png",
+          "alt": "Drawing of Glance's strip above a message box: usage so far, a choice of model size, and the reason for the pick",
+          "question": "Which AI model does this message need?",
+          "text": "My add-on for Claude Code. It says in plain words how much of your limit is used, picks a model for each message, tells you why, and learns when you disagree.",
+          "tools": "TypeScript · Claude Code"
+        }
+      ]
     },
     {
-      "repo": "prans-code/la-crime-prediction-perceptron-machine",
-      "link_label": "Dashboard",
-      "note": "updates weekly, live records"
-    },
-    {
-      "repo": "prans-code/avatar3-boxoffice",
-      "link_label": "Dashboard",
-      "note": "updates weekly, forecast any upcoming film"
-    },
-    {
-      "repo": "prans-code/send",
-      "name": "Send",
-      "description": "A free bouldering training app for the phone: daily Climb and Finger readiness scores, climbing and hangboard log, Apple Health import, meal-photo macros from Bangladesh's food table and video movement coaching",
-      "link_label": "App",
-      "note": "works offline",
-      "private_note": "Coming soon"
-    },
-    {
-      "repo": "rrraiyan/tripmate-agent",
-      "link_label": "App"
-    },
-    {
-      "repo": "rrraiyan/youtube-autopilot",
-      "team": true,
-      "description": "Give it a topic and it researches, writes, voices and edits a YouTube video with Shorts, ready to upload; built with Raiyan Razi Rahman"
-    },
-    {
-      "repo": "prans-code/glance"
-    },
-    {
-      "repo": "prans-code/gre-practice-centre",
-      "link_label": "Site"
+      "title": "Made together",
+      "projects": [
+        {
+          "repo": "rrraiyan/youtube-autopilot",
+          "name": "YouTube Autopilot",
+          "image": "autopilot.png",
+          "alt": "Drawing of the steps: idea, script, voices, pictures, video, your OK",
+          "question": "Can one idea become a finished video?",
+          "text": "Give it a topic and it writes, voices, draws and edits a video with Shorts. My part is the engine for drama and comedy series with a fixed cast, and the dashboard that runs it all from a phone. Nothing is posted until a person approves it.",
+          "with": "With <a href=\"https://github.com/rrraiyan\">Raiyan Razi Rahman</a>",
+          "tools": "Python · Cloudflare Workers",
+          "wide": true
+        },
+        {
+          "repo": "rrraiyan/tripmate-agent",
+          "name": "TripMate",
+          "image": "tripmate.png",
+          "alt": "TripMate's start page: where are we going?",
+          "question": "What would that trip really take?",
+          "text": "An AI travel agent with seven tools for visas, weather, flights, hotels, places and more. The budget is worked out in code, not guessed.",
+          "with": "With Shahad Islam Mugdho and <a href=\"https://github.com/rrraiyan\">Raiyan Razi Rahman</a>",
+          "app": "Plan a trip",
+          "site": "https://tripmate-agent.onrender.com",
+          "tools": "Node.js · LangChain · Gemini · takes a minute to wake up"
+        },
+        {
+          "repo": "prans-code/gre-practice-centre",
+          "name": "GRE Practice Centre",
+          "image": "gre.png",
+          "alt": "GRE Practice Centre home page with three practice tests, a randomized test and practice by topic",
+          "question": "Am I ready for the GRE?",
+          "text": "Free, full-length, timed tests in the current shorter format. The second section gets harder or easier with your score, as in the real exam.",
+          "with": "With <a href=\"https://github.com/rrraiyan\">Raiyan Razi Rahman</a>",
+          "app": "Take a test",
+          "site": "https://gre-practice-centre.vercel.app/",
+          "tools": "JavaScript · Python · Supabase"
+        }
+      ]
     }
   ]
 }

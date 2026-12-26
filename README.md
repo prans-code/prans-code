@@ -1,55 +1,122 @@
-# Hi, I'm Prangon
+<picture>
+  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/banner-phone-dark.svg">
+  <source media="(max-width: 600px)" srcset="assets/banner-phone-light.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <img src="assets/banner-light.svg" width="100%" alt="Prangon Sarwar. I ask a question, then build the thing that answers it. A climber on a line chart whose nine points are climbing holds, one for each project below.">
+</picture>
 
-Marketing and Data graduate from Institute of Business Administration (IBA), University of Dhaka.
+I'm a marketing and data graduate of IBA, University of Dhaka. I like to build interesting stuff, and most of it starts with a question, uses public data and keeps itself up to date. Here are nine of those questions, one for each hold on the wall. Seven have something you can open right now.
 
-I like to build interesting stuff. Most of it starts with a question, uses public data, and keeps
-itself up to date: every dashboard below refreshes on its own through GitHub Actions.
+<a href="https://www.linkedin.com/in/prangon-sarwar/"><img src="assets/badge-linkedin.svg" alt="LinkedIn"></a>
+<a href="mailto:prangonsarwar@gmail.com"><img src="assets/badge-email.svg" alt="Email"></a>
 
-**Interests:** computational social science · energy economics · forecasting and model evaluation · AI tools cheap enough to trust and check
+<!-- PROJECTS:START (built by scripts/build_projects.py; edit projects.json, not this part) -->
 
-**Tools I use:**
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![HTML](https://img.shields.io/badge/HTML-E34F26?style=flat-square&logo=html5&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
-![Cloudflare Workers](https://img.shields.io/badge/Cloudflare_Workers-F38020?style=flat-square&logo=cloudflareworkers&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
-
-## Projects
+## Dashboards that keep themselves up to date
 
 <table>
 <tr>
-<td width="50%"><a href="https://spotify-social-listening-demo.vercel.app/"><img src="assets/spotify.png" alt="Public Sentiment Monitor dashboard"></a><br><sub><b>Public Sentiment Monitor</b> · live social-media mood</sub></td>
-<td width="50%"><a href="https://bangladesh-lng-dependence.vercel.app/"><img src="assets/lng.png" alt="Bangladesh LNG Ledger site"></a><br><sub><b>Bangladesh LNG Ledger</b> · what imported gas costs</sub></td>
+<td width="50%" valign="top">
+<a href="https://bangladesh-lng-dependence.vercel.app/"><img src="assets/lng.png" width="100%" alt="Bangladesh LNG Ledger: in 2026, emergency gas cost Bangladesh Tk 670 extra for every person in the country, beside a map of the shipping routes"></a>
+<h3>Bangladesh LNG Ledger</h3>
+<b>What did the 2026 gas crisis cost each of us?</b><br>
+About Tk 670 a person. Six models on public data follow Bangladesh's gas imports, from the price of each cargo to the subsidy and the trade link with the US. It began as my BBA internship report.
+<br><br>
+<a href="https://bangladesh-lng-dependence.vercel.app/"><b>Open the dashboard</b></a> · <a href="https://github.com/prans-code/bangladesh-lng-dependence">Code</a><br><sub>Python · Jupyter · new prices monthly</sub>
+<br><img src="https://img.shields.io/github/last-commit/prans-code/bangladesh-lng-dependence?label=updated&style=flat-square&labelColor=111210&color=4d7c0f" alt="When it was last updated">
+</td>
+<td width="50%" valign="top">
+<a href="https://spotify-social-listening-demo.vercel.app/"><img src="assets/sentiment.png" width="100%" alt="Public Sentiment Monitor: people are split about Spotify, 34% positive, 31% neutral and 35% negative"></a>
+<h3>Public Sentiment Monitor</h3>
+<b>Does the mood online follow real events?</b><br>
+Collects public posts from Bluesky and YouTube about Spotify, Netflix and Apple Music, has an AI label how people feel, then flags the days when the talk jumps and the likely cause.
+<br><br>
+<a href="https://spotify-social-listening-demo.vercel.app/"><b>Open the dashboard</b></a> · <a href="https://github.com/prans-code/spotify-social-listening-demo">Code</a><br><sub>Python · Gemini · new posts daily</sub>
+<br><img src="https://img.shields.io/github/last-commit/prans-code/spotify-social-listening-demo?label=updated&style=flat-square&labelColor=111210&color=4d7c0f" alt="When it was last updated">
+</td>
 </tr>
 <tr>
-<td width="50%"><a href="https://avatar3-boxoffice.vercel.app/"><img src="assets/avatar.png" alt="Box-office forecast dashboard"></a><br><sub><b>Box-office forecast</b> · forecast vs reality</sub></td>
-<td width="50%"><a href="https://la-crime-prediction-perceptron-mach.vercel.app/"><img src="assets/la-crime.png" alt="LA crime records study"></a><br><sub><b>LA crime records</b> · a simple model, tested</sub></td>
+<td width="50%" valign="top">
+<a href="https://avatar3-boxoffice.vercel.app/"><img src="assets/film.png" width="100%" alt="Dashboard headline: I forecast Avatar 3&#x27;s opening before release. Then it opened."></a>
+<h3>Film opening forecast</h3>
+<b>Can you call a film's opening before release?</b><br>
+I tried with Avatar: Fire and Ash. My main figures ran from $139M to $269M, and it opened at $89M. The page shows why I missed, and now forecasts upcoming films every Monday.
+<br><br>
+<a href="https://avatar3-boxoffice.vercel.app/"><b>Open the dashboard</b></a> · <a href="https://github.com/prans-code/avatar3-boxoffice">Code</a><br><sub>Python · LightGBM · new forecasts weekly</sub>
+<br><img src="https://img.shields.io/github/last-commit/prans-code/avatar3-boxoffice?label=updated&style=flat-square&labelColor=111210&color=4d7c0f" alt="When it was last updated">
+</td>
+<td width="50%" valign="top">
+<a href="https://la-crime-prediction-perceptron-mach.vercel.app/"><img src="assets/la-crime.png" width="100%" alt="Dashboard headline: can a simple model tell serious crime records from the rest?"></a>
+<h3>LA crime records</h3>
+<b>Can a simple model spot a serious crime record?</b><br>
+Partly. On a million police records the simplest model scores 0.82 and the best 0.91, where 0.5 is a coin toss. The page also shows who the mistakes fall on, and what this data can't tell you.
+<br><br>
+<a href="https://la-crime-prediction-perceptron-mach.vercel.app/"><b>Open the dashboard</b></a> · <a href="https://github.com/prans-code/la-crime-prediction-perceptron-machine">Code</a><br><sub>Python · scikit-learn · TensorFlow · retrained weekly</sub>
+<br><img src="https://img.shields.io/github/last-commit/prans-code/la-crime-prediction-perceptron-machine?label=updated&style=flat-square&labelColor=111210&color=4d7c0f" alt="When it was last updated">
+</td>
 </tr>
 </table>
 
+## Apps and tools
 
-<!-- PROJECTS:START (built by scripts/build_projects.py; edit the repos, not this table) -->
-| Project | Question | Live |
-|---|---|---|
-| **[Public Sentiment Monitor](https://github.com/prans-code/spotify-social-listening-demo)** | Does public sentiment on social media track real-world events, and can cheap AI labelling be trusted to measure it? | [Dashboard](https://spotify-social-listening-demo.vercel.app/) · updates daily, live posts <br>![updated](https://img.shields.io/github/last-commit/prans-code/spotify-social-listening-demo?label=updated&style=flat-square&labelColor=1a1a1a&color=2ea043) |
-| **[The Cost of LNG Dependence and the US Trade Link](https://github.com/prans-code/bangladesh-lng-dependence)** | What does LNG dependence cost Bangladesh, and how does it link to US trade? (AmCham Bangladesh internship) | [Site](https://bangladesh-lng-dependence.vercel.app/) · updates monthly, daily oil price <br>![updated](https://img.shields.io/github/last-commit/prans-code/bangladesh-lng-dependence?label=updated&style=flat-square&labelColor=1a1a1a&color=2ea043) |
-| **[LA crime records](https://github.com/prans-code/la-crime-prediction-perceptron-machine)** | How well do a calibrated Perceptron and a small neural network classify 1M LAPD records, and do they hold up on new data? | [Dashboard](https://la-crime-prediction-perceptron-mach.vercel.app/) · updates weekly, live records <br>![updated](https://img.shields.io/github/last-commit/prans-code/la-crime-prediction-perceptron-machine?label=updated&style=flat-square&labelColor=1a1a1a&color=2ea043) |
-| **[Forecasting a film's US opening weekend](https://github.com/prans-code/avatar3-boxoffice)** | A dated forecast of Avatar: Fire and Ash's US opening, checked against the real result, then a post-mortem of why it missed | [Dashboard](https://avatar3-boxoffice.vercel.app/) · updates weekly, forecast any upcoming film <br>![updated](https://img.shields.io/github/last-commit/prans-code/avatar3-boxoffice?label=updated&style=flat-square&labelColor=1a1a1a&color=2ea043) |
-| **[Send](https://github.com/prans-code/send)** | A free bouldering training app for the phone: daily Climb and Finger readiness scores, climbing and hangboard log, Apple Health import, meal-photo macros from Bangladesh's food table and video movement coaching | [App](https://send-iota-six.vercel.app) · works offline <br>![updated](https://img.shields.io/github/last-commit/prans-code/send?label=updated&style=flat-square&labelColor=1a1a1a&color=2ea043) |
-| **[TripMate](https://github.com/rrraiyan/tripmate-agent)** | AI travel agent that checks visa rules, flights, hotels and weather with live tools, works out the budget in code and writes a day-by-day plan. Web and Telegram. Team project. | [App](https://tripmate-agent.onrender.com) <br>![updated](https://img.shields.io/github/last-commit/rrraiyan/tripmate-agent?label=updated&style=flat-square&labelColor=1a1a1a&color=2ea043) |
-| **[YouTube Autopilot](https://github.com/rrraiyan/youtube-autopilot)** (team project) | Give it a topic and it researches, writes, voices and edits a YouTube video with Shorts, ready to upload; built with Raiyan Razi Rahman | [Repo](https://github.com/rrraiyan/youtube-autopilot) <br>![updated](https://img.shields.io/github/last-commit/rrraiyan/youtube-autopilot?label=updated&style=flat-square&labelColor=1a1a1a&color=2ea043) |
-| **[Glance](https://github.com/prans-code/glance)** | My own add-on for Claude Code: usage in plain words and an automatic model router above the message box | [Repo](https://github.com/prans-code/glance) <br>![updated](https://img.shields.io/github/last-commit/prans-code/glance?label=updated&style=flat-square&labelColor=1a1a1a&color=2ea043) |
-| **[GRE Practice Centre](https://github.com/prans-code/gre-practice-centre)** | Free, timed GRE practice in the current shorter format | [Site](https://gre-practice-centre.vercel.app/) <br>![updated](https://img.shields.io/github/last-commit/prans-code/gre-practice-centre?label=updated&style=flat-square&labelColor=1a1a1a&color=2ea043) |
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://send-iota-six.vercel.app"><img src="assets/send.png" width="100%" alt="Three screens of the Send app: the home screen, a week&#x27;s training plan and the hang timer"></a>
+<h3>Send</h3>
+<b>Should I climb hard today?</b><br>
+A bouldering training app for the phone. A quick check-in scores how ready your body and fingers are, then plans your week. It also logs climbs and estimates a meal's macros from a photo. Works offline.
+<br><br>
+<a href="https://send-iota-six.vercel.app"><b>Open the app</b></a><br><sub>JavaScript · Supabase · Gemini</sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/prans-code/glance"><img src="assets/glance.png" width="100%" alt="Drawing of Glance&#x27;s strip above a message box: usage so far, a choice of model size, and the reason for the pick"></a>
+<h3>Glance</h3>
+<b>Which AI model does this message need?</b><br>
+My add-on for Claude Code. It says in plain words how much of your limit is used, picks a model for each message, tells you why, and learns when you disagree.
+<br><br>
+<a href="https://github.com/prans-code/glance"><b>See the code</b></a><br><sub>TypeScript · Claude Code</sub>
+</td>
+</tr>
+</table>
+
+## Made together
+
+<table>
+<tr>
+<td colspan="2" valign="top">
+<a href="https://github.com/rrraiyan/youtube-autopilot"><img src="assets/autopilot.png" width="100%" alt="Drawing of the steps: idea, script, voices, pictures, video, your OK"></a>
+<h3>YouTube Autopilot</h3>
+<b>Can one idea become a finished video?</b><br>
+Give it a topic and it writes, voices, draws and edits a video with Shorts. My part is the engine for drama and comedy series with a fixed cast, and the dashboard that runs it all from a phone. Nothing is posted until a person approves it.
+<br><br>
+<a href="https://github.com/rrraiyan/youtube-autopilot"><b>See the code</b></a><br><sub>With <a href="https://github.com/rrraiyan">Raiyan Razi Rahman</a><br>Python · Cloudflare Workers</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://tripmate-agent.onrender.com"><img src="assets/tripmate.png" width="100%" alt="TripMate&#x27;s start page: where are we going?"></a>
+<h3>TripMate</h3>
+<b>What would that trip really take?</b><br>
+An AI travel agent with seven tools for visas, weather, flights, hotels, places and more. The budget is worked out in code, not guessed.
+<br><br>
+<a href="https://tripmate-agent.onrender.com"><b>Plan a trip</b></a> · <a href="https://github.com/rrraiyan/tripmate-agent">Code</a><br><sub>With Shahad Islam Mugdho and <a href="https://github.com/rrraiyan">Raiyan Razi Rahman</a><br>Node.js · LangChain · Gemini · takes a minute to wake up</sub>
+</td>
+<td width="50%" valign="top">
+<a href="https://gre-practice-centre.vercel.app/"><img src="assets/gre.png" width="100%" alt="GRE Practice Centre home page with three practice tests, a randomized test and practice by topic"></a>
+<h3>GRE Practice Centre</h3>
+<b>Am I ready for the GRE?</b><br>
+Free, full-length, timed tests in the current shorter format. The second section gets harder or easier with your score, as in the real exam.
+<br><br>
+<a href="https://gre-practice-centre.vercel.app/"><b>Take a test</b></a> · <a href="https://github.com/prans-code/gre-practice-centre">Code</a><br><sub>With <a href="https://github.com/rrraiyan">Raiyan Razi Rahman</a><br>JavaScript · Python · Supabase</sub>
+</td>
+</tr>
+</table>
+
 <!-- PROJECTS:END -->
 
-<sub>This table rebuilds itself every day: [`scripts/build_projects.py`](scripts/build_projects.py) reads each repository's own title, description and website.</sub>
+## What I'm curious about
 
+Computational social science, energy economics, forecasting and how to test it, and AI tools cheap enough to trust and check.
 
-## Contact
-
-[LinkedIn](https://www.linkedin.com/in/prangon-sarwar/) · prangonsarwar@gmail.com
-
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=prans-code&layout=compact&hide_border=true&theme=transparent)
+<sub>Python · JavaScript · Jupyter · GitHub Actions · Vercel · Cloudflare Workers · Supabase</sub>
