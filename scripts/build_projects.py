@@ -52,6 +52,10 @@ def card(p: dict, info: dict | None, width: str) -> str:
         links.append(f'<a href="{escape(app)}"><b>{p["app"]}</b></a>')
     if code:
         links.append(f'<a href="{escape(code)}">{"Code" if app else "<b>See the code</b>"}</a>')
+    updated = ""
+    if p.get("badge") and info:
+        updated = (f' &nbsp;<img src="https://img.shields.io/github/last-commit/{p["repo"]}?label=updated&style=flat-square'
+                   '&labelColor=111210&color=4d7c0f" align="top" alt="When it was last updated">')
     small = [p["with"]] if p.get("with") else []
     small.append(p["tools"])
     lines = [
@@ -61,10 +65,8 @@ def card(p: dict, info: dict | None, width: str) -> str:
         f'<b>{p["question"]}</b><br>',
         p["text"],
         "<br><br>",
-        " · ".join(links) + ("<br>" if links else "") + "<sub>" + "<br>".join(small) + "</sub>",
+        " · ".join(links) + updated + ("<br>" if links else "") + "<sub>" + "<br>".join(small) + "</sub>",
     ]
-    if p.get("badge") and info:
-        lines.append(f'<br><img src="https://img.shields.io/github/last-commit/{p["repo"]}?label=updated&style=flat-square&labelColor=111210&color=4d7c0f" alt="When it was last updated">')
     return "\n".join(lines + ["</td>"])
 
 
@@ -80,8 +82,9 @@ def section(group: dict, infos: dict[str, dict | None]) -> str:
             row = []
     if row:
         rows.append("\n".join(row))
-    body = "\n".join(f"<tr>\n{r}\n</tr>" for r in rows)
-    return f'## {group["title"]}\n\n<table>\n{body}\n</table>'
+    # One table per row: GitHub shades every second row of a longer table grey.
+    tables = "\n\n".join(f"<table>\n<tr>\n{r}\n</tr>\n</table>" for r in rows)
+    return f'## {group["title"]}\n\n{tables}'
 
 
 def build(cfg: dict, infos: dict[str, dict | None]) -> str:

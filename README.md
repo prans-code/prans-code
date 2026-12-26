@@ -22,8 +22,7 @@ I'm a marketing and data graduate of IBA, University of Dhaka. I like to build i
 <b>What did the 2026 gas crisis cost each of us?</b><br>
 About Tk 670 a person. Six models on public data follow Bangladesh's gas imports, from the price of each cargo to the subsidy and the trade link with the US. It began as my BBA internship report.
 <br><br>
-<a href="https://bangladesh-lng-dependence.vercel.app/"><b>Open the dashboard</b></a> · <a href="https://github.com/prans-code/bangladesh-lng-dependence">Code</a><br><sub>Python · Jupyter · new prices monthly</sub>
-<br><img src="https://img.shields.io/github/last-commit/prans-code/bangladesh-lng-dependence?label=updated&style=flat-square&labelColor=111210&color=4d7c0f" alt="When it was last updated">
+<a href="https://bangladesh-lng-dependence.vercel.app/"><b>Open the dashboard</b></a> · <a href="https://github.com/prans-code/bangladesh-lng-dependence">Code</a> &nbsp;<img src="https://img.shields.io/github/last-commit/prans-code/bangladesh-lng-dependence?label=updated&style=flat-square&labelColor=111210&color=4d7c0f" align="top" alt="When it was last updated"><br><sub>Python · Jupyter · new prices monthly</sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://spotify-social-listening-demo.vercel.app/"><img src="assets/sentiment.png" width="100%" alt="Public Sentiment Monitor: people are split about Spotify, 34% positive, 31% neutral and 35% negative"></a>
@@ -31,10 +30,12 @@ About Tk 670 a person. Six models on public data follow Bangladesh's gas imports
 <b>Does the mood online follow real events?</b><br>
 Collects public posts from Bluesky and YouTube about Spotify, Netflix and Apple Music, has an AI label how people feel, then flags the days when the talk jumps and the likely cause.
 <br><br>
-<a href="https://spotify-social-listening-demo.vercel.app/"><b>Open the dashboard</b></a> · <a href="https://github.com/prans-code/spotify-social-listening-demo">Code</a><br><sub>Python · Gemini · new posts daily</sub>
-<br><img src="https://img.shields.io/github/last-commit/prans-code/spotify-social-listening-demo?label=updated&style=flat-square&labelColor=111210&color=4d7c0f" alt="When it was last updated">
+<a href="https://spotify-social-listening-demo.vercel.app/"><b>Open the dashboard</b></a> · <a href="https://github.com/prans-code/spotify-social-listening-demo">Code</a> &nbsp;<img src="https://img.shields.io/github/last-commit/prans-code/spotify-social-listening-demo?label=updated&style=flat-square&labelColor=111210&color=4d7c0f" align="top" alt="When it was last updated"><br><sub>Python · Gemini · new posts daily</sub>
 </td>
 </tr>
+</table>
+
+<table>
 <tr>
 <td width="50%" valign="top">
 <a href="https://avatar3-boxoffice.vercel.app/"><img src="assets/film.png" width="100%" alt="Dashboard headline: I forecast Avatar 3&#x27;s opening before release. Then it opened."></a>
@@ -42,8 +43,7 @@ Collects public posts from Bluesky and YouTube about Spotify, Netflix and Apple 
 <b>Can you call a film's opening before release?</b><br>
 I tried with Avatar: Fire and Ash. My main figures ran from $139M to $269M, and it opened at $89M. The page shows why I missed, and now forecasts upcoming films every Monday.
 <br><br>
-<a href="https://avatar3-boxoffice.vercel.app/"><b>Open the dashboard</b></a> · <a href="https://github.com/prans-code/avatar3-boxoffice">Code</a><br><sub>Python · LightGBM · new forecasts weekly</sub>
-<br><img src="https://img.shields.io/github/last-commit/prans-code/avatar3-boxoffice?label=updated&style=flat-square&labelColor=111210&color=4d7c0f" alt="When it was last updated">
+<a href="https://avatar3-boxoffice.vercel.app/"><b>Open the dashboard</b></a> · <a href="https://github.com/prans-code/avatar3-boxoffice">Code</a> &nbsp;<img src="https://img.shields.io/github/last-commit/prans-code/avatar3-boxoffice?label=updated&style=flat-square&labelColor=111210&color=4d7c0f" align="top" alt="When it was last updated"><br><sub>Python · LightGBM · new forecasts weekly</sub>
 </td>
 <td width="50%" valign="top">
 <a href="https://la-crime-prediction-perceptron-mach.vercel.app/"><img src="assets/la-crime.png" width="100%" alt="Dashboard headline: can a simple model tell serious crime records from the rest?"></a>
@@ -51,8 +51,7 @@ I tried with Avatar: Fire and Ash. My main figures ran from $139M to $269M, and 
 <b>Can a simple model spot a serious crime record?</b><br>
 Partly. On a million police records the simplest model scores 0.82 and the best 0.91, where 0.5 is a coin toss. The page also shows who the mistakes fall on, and what this data can't tell you.
 <br><br>
-<a href="https://la-crime-prediction-perceptron-mach.vercel.app/"><b>Open the dashboard</b></a> · <a href="https://github.com/prans-code/la-crime-prediction-perceptron-machine">Code</a><br><sub>Python · scikit-learn · TensorFlow · retrained weekly</sub>
-<br><img src="https://img.shields.io/github/last-commit/prans-code/la-crime-prediction-perceptron-machine?label=updated&style=flat-square&labelColor=111210&color=4d7c0f" alt="When it was last updated">
+<a href="https://la-crime-prediction-perceptron-mach.vercel.app/"><b>Open the dashboard</b></a> · <a href="https://github.com/prans-code/la-crime-prediction-perceptron-machine">Code</a> &nbsp;<img src="https://img.shields.io/github/last-commit/prans-code/la-crime-prediction-perceptron-machine?label=updated&style=flat-square&labelColor=111210&color=4d7c0f" align="top" alt="When it was last updated"><br><sub>Python · scikit-learn · TensorFlow · retrained weekly</sub>
 </td>
 </tr>
 </table>
@@ -93,6 +92,9 @@ Give it a topic and it writes, voices, draws and edits a video with Shorts. My p
 <a href="https://github.com/rrraiyan/youtube-autopilot"><b>See the code</b></a><br><sub>With <a href="https://github.com/rrraiyan">Raiyan Razi Rahman</a><br>Python · Cloudflare Workers</sub>
 </td>
 </tr>
+</table>
+
+<table>
 <tr>
 <td width="50%" valign="top">
 <a href="https://tripmate-agent.onrender.com"><img src="assets/tripmate.png" width="100%" alt="TripMate&#x27;s start page: where are we going?"></a>
