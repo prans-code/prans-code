@@ -84,12 +84,12 @@ My add-on for Claude Code. It says in plain words how much of your limit is used
 <table>
 <tr>
 <td colspan="2" valign="top">
-<a href="https://github.com/rrraiyan/youtube-autopilot"><img src="assets/autopilot.png" width="100%" alt="Drawing of the steps: idea, script, voices, pictures, video, your OK"></a>
+<a href="https://github.com/rrraiyan/Autopilot"><img src="assets/autopilot.png" width="100%" alt="Drawing of the steps: idea, script, voices, pictures, video, your OK"></a>
 <h3>YouTube Autopilot</h3>
 <b>Can one idea become a finished video?</b><br>
 Give it a topic and it writes, voices, draws and edits a video with Shorts. My part is the engine for drama and comedy series with a fixed cast, and the dashboard that runs it all from a phone. Nothing is posted until a person approves it.
 <br><br>
-<a href="https://github.com/rrraiyan/youtube-autopilot"><b>See the code</b></a><br><sub>With <a href="https://github.com/rrraiyan">Raiyan Razi Rahman</a><br>Python · Cloudflare Workers</sub>
+<a href="https://github.com/rrraiyan/Autopilot"><b>See the code</b></a><br><sub>With <a href="https://github.com/rrraiyan">Raiyan Razi Rahman</a><br>Python · Cloudflare Workers</sub>
 </td>
 </tr>
 </table>
